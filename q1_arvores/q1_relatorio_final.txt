@@ -1,0 +1,65 @@
+================ RELATÓRIO DO EXPERIMENTO 1 (ÁRVORES - EDUCACIONAL) ================
+
+Dataset carregado: Student Performance - Mathematics
+Tamanho original: (395, 33)
+
+Classes a prever (Binário - Aprovado / Reprovado):
+Desempenho
+Aprovado     265
+Reprovado    130
+
+Instâncias - Treino: 237 | Validação: 79 | Teste: 79
+
+--- 1. Experimento de Overfitting (Profundidade) ---
+-> A Árvore 'Gigante' (sem limite) chegou a 113 nodos.
+-> Acurácia no Treino (Gigante): 1.0000
+-> Acurácia na Validação (Gigante): 0.6456
+
+--- 2. Experimento de Pós-Poda (Cost Complexity Pruning - CCP) ---
+-> A Melhor Árvore Podada por CCP ficou com apenas 3 nodos.
+-> Acurácia no Treino (Podada): 0.7089
+-> Acurácia na Validação (Podada): 0.7595
+
+--- 3. AVALIAÇÃO FINAL NO CONJUNTO DE TESTE ---
+Acurácia Teste (Árvore com Overfitting): 0.6203
+Acurácia Teste (Árvore Pós-Podada)     : 0.7342
+
+Conclusão para o Relatório:
+A pós-poda CCP reduziu a complexidade decorativa e otimizou a generalização em dados não vistos.
+
+--- 4. DEMONSTRAÇÃO PRÁTICA (Validação Humana) ---
+Selecionando 5 instâncias aleatórias do conjunto de TESTE...
+
+Aluno #1 (ID original no CSV: 226)
+  - Principais Atributos: {'failures': 0, 'internet_yes': True, 'romantic_yes': False}...
+  - A Árvore Previu  : 'Aprovado'
+  - O Status Real era: 'Aprovado'
+  - Resultado: ACERTOU! [ V ]
+------------------------------------------------------------
+Aluno #2 (ID original no CSV: 143)
+  - Principais Atributos: {'failures': 0, 'internet_yes': True, 'romantic_yes': False}...
+  - A Árvore Previu  : 'Aprovado'
+  - O Status Real era: 'Aprovado'
+  - Resultado: ACERTOU! [ V ]
+------------------------------------------------------------
+Aluno #3 (ID original no CSV: 3)
+  - Principais Atributos: {'failures': 0, 'internet_yes': True, 'romantic_yes': True}...
+  - A Árvore Previu  : 'Aprovado'
+  - O Status Real era: 'Aprovado'
+  - Resultado: ACERTOU! [ V ]
+------------------------------------------------------------
+Aluno #4 (ID original no CSV: 19)
+  - Principais Atributos: {'failures': 0, 'internet_yes': True, 'romantic_yes': False}...
+  - A Árvore Previu  : 'Aprovado'
+  - O Status Real era: 'Aprovado'
+  - Resultado: ACERTOU! [ V ]
+------------------------------------------------------------
+Aluno #5 (ID original no CSV: 117)
+  - Principais Atributos: {'failures': 0, 'internet_yes': True, 'romantic_yes': False}...
+  - A Árvore Previu  : 'Aprovado'
+  - O Status Real era: 'Aprovado'
+  - Resultado: ACERTOU! [ V ]
+------------------------------------------------------------
+
+--- 5. ESTRUTURA VISUAL DA ÁRVORE ---
+Imagem da árvore renderizada salva em: 'q1_estrutura_arvore.png'

@@ -1,0 +1,68 @@
+================ RELATÓRIO DO EXPERIMENTO 1 (V2 - ABLAÇÃO SOCIAL) ================
+
+Dataset carregado: Student Performance - Mathematics (CENÁRIO V2 - ABLAÇÃO)
+Tamanho original: (395, 33)
+
+Classes a prever (Binário - Aprovado / Reprovado):
+Desempenho
+Aprovado     265
+Reprovado    130
+
+[!] AVISO: Colunas 'G1', 'G2', 'G3' e 'failures' removidas intencionalmente.
+
+Instâncias - Treino: 237 | Validação: 79 | Teste: 79
+
+--- 1. Experimento de Overfitting (Profundidade) ---
+-> A Árvore 'Gigante' (sem limite) chegou a 111 nodos.
+-> Acurácia no Treino (Gigante): 1.0000
+-> Acurácia na Validação (Gigante): 0.5823
+
+--- 2. Experimento de Pós-Poda (CCP) ---
+-> A Melhor Árvore Podada por CCP ficou com 7 nodos.
+-> Acurácia no Treino (Podada): 0.7089
+-> Acurácia na Validação (Podada): 0.7089
+
+--- 3. AVALIAÇÃO FINAL NO CONJUNTO DE TESTE ---
+Acurácia Teste (Árvore com Overfitting): 0.6456
+Acurácia Teste (Árvore Pós-Podada)     : 0.6709
+
+Conclusão Acadêmica (Estudo de Ablação):
+Removendo a variável 'failures', o modelo foi forçado a mapear padrões socioeconômicos reais,
+resultando em uma árvore estruturalmente mais rica, ainda que com acurácia levemente ajustada.
+
+--- 4. DEMONSTRAÇÃO PRÁTICA (Validação Humana) ---
+Selecionando 5 instâncias aleatórias do conjunto de TESTE...
+
+Aluno #1 (ID original no CSV: 138)
+  - Principais Atributos: {'famrel': 4, 'goout': 4, 'absences': 0}...
+  - A Árvore Previu  : 'Reprovado'
+  - O Status Real era: 'Aprovado'
+  - Resultado: ERROU!   [ X ]
+------------------------------------------------------------
+Aluno #2 (ID original no CSV: 58)
+  - Principais Atributos: {'famrel': 4, 'goout': 2, 'absences': 2}...
+  - A Árvore Previu  : 'Aprovado'
+  - O Status Real era: 'Reprovado'
+  - Resultado: ERROU!   [ X ]
+------------------------------------------------------------
+Aluno #3 (ID original no CSV: 135)
+  - Principais Atributos: {'famrel': 4, 'goout': 3, 'absences': 0}...
+  - A Árvore Previu  : 'Reprovado'
+  - O Status Real era: 'Reprovado'
+  - Resultado: ACERTOU! [ V ]
+------------------------------------------------------------
+Aluno #4 (ID original no CSV: 285)
+  - Principais Atributos: {'famrel': 4, 'goout': 3, 'absences': 2}...
+  - A Árvore Previu  : 'Aprovado'
+  - O Status Real era: 'Aprovado'
+  - Resultado: ACERTOU! [ V ]
+------------------------------------------------------------
+Aluno #5 (ID original no CSV: 179)
+  - Principais Atributos: {'famrel': 5, 'goout': 3, 'absences': 4}...
+  - A Árvore Previu  : 'Aprovado'
+  - O Status Real era: 'Aprovado'
+  - Resultado: ACERTOU! [ V ]
+------------------------------------------------------------
+
+--- 5. ESTRUTURA VISUAL DA ÁRVORE ---
+Imagem da árvore renderizada salva em: 'q1_estrutura_arvore_v2.png'
